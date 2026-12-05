@@ -1,1 +1,0 @@
-Nightshift counts every x402 payment on-chain — and corrects its own numbers in public.
